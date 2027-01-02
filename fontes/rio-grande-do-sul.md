@@ -90,6 +90,17 @@ Nos anos 1940, apareceram Antônio Prado, Caçapava do Sul, Cachoeira do Sul, Ca
 
 *Engana* porque a lista só mostra os cartórios daquela busca, e não o acervo inteiro. Papel que não foi indexado pode existir: pergunte ao arquivo. Escrever o nome da cidade na busca não resolve, porque ela procura nome de gente: "São Leopoldo" trouxe um noivo chamado Leopoldo. Habilitação recente pode ser de gente viva: essa não se pesquisa. Testado em 29/12/2026 com Silva, Schmidt, Müller e Santos, entre 1940 e 1950. Dica de [bruschu](https://github.com/bruschu).
 
+**Mariana Pimentel e Sertão Santana aparecem como Porto Alegre.** Eram parte do 8º distrito da capital, e o casamento feito ali está no cartório de Porto Alegre. Serve para achar pais e origem das famílias alemãs e polonesas dessa colônia.
+
+1. Na mesma busca, escreva só o sobrenome e deixe os anos em branco.
+2. No resultado, procure "Cartório do Registro Civil de Porto Alegre" e clique na linha.
+3. Leia o campo **Localidade**: só ali a ficha diz "Mariana Pimentel".
+4. Abra todas as folhas. Pode haver certidão de batismo estrangeira, com o sobrenome de solteira da mãe.
+
+Exemplo inventado: Bento Jatobá aparece como casado em Porto Alegre em 1904. Na ficha, a Localidade é Mariana Pimentel. Os pais dele, então, podem ser da colônia, e não da cidade.
+
+*Engana* porque a lista do resultado mostra só Porto Alegre, e a busca por som mistura sobrenomes. Não sei que anos estão completos. Testado em 31/12/2026: quatro sobrenomes, quatro fichas de 1900 a 1907, todas dessa colônia e com as folhas fotografadas. Dica de [LucasMachadoAF](https://github.com/LucasMachadoAF).
+
 ### Colonos chegados a Porto Alegre de 1857 a 1863
 O livro diz o dia da chegada e a colônia de destino. Tem um índice datilografado por sobrenome. A busca comum por nome pode não mostrar este livro, mas a busca por texto entra no filme: [comece por ela](#o-mesmo-filme-pela-busca-de-texto) e folheie se vier zero.
 
